@@ -4,11 +4,17 @@
 
 **Agents**: 5 agents (3 execution + 2 validators)
 **Time**: ~35-45 minutes
-**Automation**: 95% hands-off
+**Automation**: 95% hands-off/
 
 ---
 
 ## INPUTS [EDIT HERE]
+
+This project should replicate an existing given beauty salon website the closest as possible.
+Analyse this website and create the new website exactly like this one with shadcn blocks as explained below:
+https://ladylicious.ch/en/home-eng/
+This project should be able to be used as a template for such businesses like beauty salons, nail salons, massages and other such companies.
+Use placeholder text replicating the given website link and also create own texts and descriptions placeholders that could correspond to such businesses.
 
 Only use shadcn_search components for UI and don't create custom components unless absolutely necessary.
 Execute as many tasks as possible in parallel and use multiple instances of the same subagent when you delegate the tasks.
@@ -21,28 +27,29 @@ Before starting, document all business information and requirements in requireme
 
 
 ### Business Information
-- **Company/Project Name**: [Your name]
-- **Industry**: [Industry/type]
-- **Purpose**: [What this website is for - 1 sentence]
-- **Target Audience**: [Who will use this]
+- **Company/Project Name**: [own created placeholder]
+- **Industry**: beauty
+- **Purpose**: for a beauty salon business or any business in this area
+- **Target Audience**: mainly women but also others (non specific)
 
 ### Pages Required
 List all pages you need (simpler structure):
 - Homepage
-- About
+- Services
+- About us
 - Contact
-- [Add more if needed...]
+- Impressum
+- Data Protection
 
 ### Languages
-- **Languages**: [e.g., en (English only), or en + de]
+- **Languages**: en + de
 
 ### Features
 Check what you need:
-- [ ] Contact form
-- [ ] Multi-language support (next-intl)
+- [x] Contact form
+- [x] Multi-language support (next-intl)
 - [ ] Newsletter signup
 - [ ] Simple blog
-- [ ] [Other features...]
 
 ### Brand Guidelines (Optional)
 - **Tone**: [Professional / Friendly / Casual]

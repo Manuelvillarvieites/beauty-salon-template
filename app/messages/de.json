@@ -1,1 +1,243 @@
-{}
+{
+  "nav": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "bookNow": "Jetzt Buchen"
+  },
+  "hero": {
+    "title": "Premier Beauty Salon in Zürich",
+    "subtitle": "Professionelle Beauty-Behandlungen seit 2014",
+    "cta": "Termin vereinbaren"
+  },
+  "intro": {
+    "heading": "Willkommen bei [Salon Name]",
+    "text": "Seit 2014 bieten wir erstklassige Beauty-Behandlungen mit höchster Professionalität und Sorgfalt. Unser erfahrenes Team sorgt für Ihr Wohlbefinden und Ihre Schönheit."
+  },
+  "services": {
+    "title": "Unsere Leistungen",
+    "description": "Entdecken Sie unser umfassendes Angebot an professionellen Beauty-Behandlungen",
+    "manicure": {
+      "title": "Maniküre & Pediküre",
+      "description": "Professionelle Hand- und Fusspflege mit hochwertigen CND Shellac-Produkten. Wir bieten klassische Maniküre, Gelnägel und japanische Nagelpflege für langanhaltende Ergebnisse.",
+      "treatments": [
+        "Klassische Maniküre",
+        "Gelnägel",
+        "Shellac",
+        "Japanische Maniküre",
+        "Spa-Pediküre"
+      ]
+    },
+    "waxing": {
+      "title": "Waxing",
+      "description": "Sanfte und effektive Haarentfernung mit warmem Wachs. Unsere erfahrenen Kosmetikerinnen sorgen für eine schmerzarme Behandlung mit professionellen Produkten.",
+      "treatments": [
+        "Beine",
+        "Bikinizone",
+        "Achseln",
+        "Gesicht",
+        "Ganzkörper"
+      ]
+    },
+    "laser": {
+      "title": "Laser-Haarentfernung",
+      "description": "Dauerhafte Haarentfernung mit modernster SHR-Technologie aus Deutschland. Unser 3-Wellenlängen-Gerät ist für alle Hauttypen geeignet und liefert sichere, langfristige Ergebnisse.",
+      "treatments": [
+        "Gesicht",
+        "Körper",
+        "Intimbereich",
+        "Beine",
+        "Achseln"
+      ]
+    },
+    "facials": {
+      "title": "Gesichtsbehandlungen",
+      "description": "Revitalisierende Gesichtsbehandlungen mit Dermalogica-Profiprodukten. Von HydraFacial bis Anti-Aging – individuell auf Ihren Hauttyp abgestimmt.",
+      "treatments": [
+        "HydraFacial",
+        "Anti-Aging",
+        "Akne-Behandlung",
+        "Tiefenreinigung",
+        "Feuchtigkeitsbehandlung"
+      ]
+    },
+    "lashes": {
+      "title": "Wimpern & Augenbrauen",
+      "description": "Perfekte Wimpern und Augenbrauen durch Extensions, Lifting, Färben und Formen. Professionelle Anwendung für einen natürlichen, ausdrucksstarken Look.",
+      "treatments": [
+        "Wimpernverlängerung",
+        "Wimpernlifting",
+        "Augenbrauenfärbung",
+        "Augenbrauenformung",
+        "Brow Lamination"
+      ]
+    }
+  },
+  "team": {
+    "title": "Unser Team",
+    "description": "Lernen Sie unsere erfahrenen Beauty-Spezialisten kennen",
+    "members": [
+      {
+        "name": "Sarah Müller",
+        "role": "Inhaberin & Senior Stylistin"
+      },
+      {
+        "name": "Anna Schmidt",
+        "role": "Kosmetikerin & Waxing-Spezialistin"
+      },
+      {
+        "name": "Lisa Weber",
+        "role": "Laser-Technikerin"
+      },
+      {
+        "name": "Maria Fischer",
+        "role": "Nagelpflege-Expertin"
+      },
+      {
+        "name": "Julia Meyer",
+        "role": "Wimpern- & Augenbrauen-Stylistin"
+      },
+      {
+        "name": "Laura Becker",
+        "role": "Gesichtsbehandlungs-Spezialistin"
+      },
+      {
+        "name": "Nina Wagner",
+        "role": "Beauty-Therapeutin"
+      },
+      {
+        "name": "Sophie Hofmann",
+        "role": "Kosmetikerin"
+      }
+    ]
+  },
+  "features": {
+    "title": "Warum uns wählen?",
+    "professionalism": {
+      "title": "Höchste Professionalität",
+      "description": "Zertifizierte Fachkräfte mit jahrelanger Erfahrung und kontinuierlicher Weiterbildung"
+    },
+    "products": {
+      "title": "Premium-Produkte",
+      "description": "Nur hochwertige Markenprodukte von Dermalogica, CND und anderen führenden Herstellern"
+    },
+    "location": {
+      "title": "Zentrale Lage",
+      "description": "Im Stadtzentrum gelegen, einfach mit öffentlichen Verkehrsmitteln erreichbar"
+    }
+  },
+  "testimonials": {
+    "title": "Was unsere Kunden sagen",
+    "rating": "4.9/5.0",
+    "reviewCount": "500+ Bewertungen",
+    "reviews": [
+      {
+        "text": "Absolut professioneller Service! Ich komme seit Jahren hierher und bin immer begeistert.",
+        "author": "Maria K.",
+        "rating": 5
+      },
+      {
+        "text": "Die besten Gesichtsbehandlungen in Zürich. Meine Haut sieht fantastisch aus!",
+        "author": "Sophie L.",
+        "rating": 5
+      },
+      {
+        "text": "Sehr freundliches Team und exzellente Ergebnisse bei der Laser-Haarentfernung.",
+        "author": "Anna M.",
+        "rating": 5
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontaktieren Sie uns",
+    "description": "Buchen Sie Ihren Termin oder kontaktieren Sie uns für weitere Informationen",
+    "form": {
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "message": "Nachricht",
+      "submit": "Nachricht senden",
+      "success": "Vielen Dank! Wir melden uns bald bei Ihnen.",
+      "error": "Fehler beim Senden der Nachricht. Bitte versuchen Sie es erneut.",
+      "firstNameRequired": "Vorname ist erforderlich",
+      "lastNameRequired": "Nachname ist erforderlich",
+      "emailRequired": "E-Mail ist erforderlich",
+      "emailInvalid": "Ungültige E-Mail-Adresse",
+      "messageRequired": "Nachricht ist erforderlich"
+    },
+    "info": {
+      "address": "Musterstrasse 123, 8000 Zürich",
+      "phone": "+41 44 123 45 67",
+      "email": "info@beautysalon.ch",
+      "hours": {
+        "title": "Öffnungszeiten",
+        "weekdays": "Montag - Freitag: 09:00 - 19:00",
+        "saturday": "Samstag: 09:00 - 17:00",
+        "sunday": "Sonntag: Geschlossen"
+      }
+    }
+  },
+  "footer": {
+    "about": "Über uns",
+    "quickLinks": "Schnelllinks",
+    "legal": "Rechtliches",
+    "impressum": "Impressum",
+    "dataProtection": "Datenschutz",
+    "copyright": "© 2024 Beauty Salon. Alle Rechte vorbehalten.",
+    "description": "Ihr Beauty Salon für professionelle Beauty-Behandlungen im Herzen von Zürich."
+  },
+  "pages": {
+    "services": {
+      "title": "Unsere Leistungen",
+      "subtitle": "Entdecken Sie unser komplettes Angebot",
+      "cta": "Termin vereinbaren"
+    },
+    "about": {
+      "title": "Über uns",
+      "subtitle": "Lernen Sie uns kennen",
+      "story": {
+        "heading": "Unsere Geschichte",
+        "text": "Seit 2014 sind wir Ihr zuverlässiger Partner für professionelle Beauty-Behandlungen. Mit Leidenschaft, Fachwissen und modernster Technologie zaubern wir täglich strahlende Gesichter und zufriedene Kundinnen. Unser Team besteht aus zertifizierten Fachkräften, die sich kontinuierlich weiterbilden, um Ihnen die besten Behandlungen zu bieten."
+      }
+    },
+    "contact": {
+      "title": "Kontakt",
+      "subtitle": "Wir freuen uns auf Ihre Nachricht"
+    },
+    "impressum": {
+      "title": "Impressum",
+      "company": "Firmenname",
+      "companyPlaceholder": "[Firmenname einfügen]",
+      "address": "Adresse",
+      "addressPlaceholder": "[Adresse einfügen]",
+      "contact": "Kontakt",
+      "phone": "Telefon",
+      "email": "E-Mail",
+      "responsible": "Verantwortlich für den Inhalt",
+      "vat": "USt-IdNr.",
+      "register": "Handelsregister"
+    },
+    "dataProtection": {
+      "title": "Datenschutzerklärung",
+      "intro": "Diese Datenschutzerklärung klärt Sie über die Art, den Umfang und Zweck der Verarbeitung von personenbezogenen Daten innerhalb unseres Onlineangebotes auf.",
+      "collection": {
+        "title": "Datenerfassung",
+        "text": "Wir erheben und verwenden personenbezogene Daten nur, soweit dies zur Bereitstellung einer funktionsfähigen Website sowie unserer Inhalte und Leistungen erforderlich ist."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "text": "Unsere Webseite verwendet Cookies. Das sind kleine Textdateien, die Ihr Webbrowser auf Ihrem Endgerät speichert. Cookies helfen uns dabei, unser Angebot nutzerfreundlicher zu machen."
+      },
+      "contact": {
+        "title": "Kontaktformular",
+        "text": "Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem Anfrageformular inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert."
+      },
+      "rights": {
+        "title": "Ihre Rechte",
+        "text": "Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer personenbezogenen Daten."
+      }
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "services": "Dienstleistungen",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "bookNow": "Jetzt buchen"
+  },
+  "hero": {
+    "title": "Premium Beauty Salon in Zürich",
+    "subtitle": "Professionelle Schönheitsbehandlungen seit 2014",
+    "cta": "Termin buchen"
+  },
+  "intro": {
+    "heading": "Willkommen bei Ladylicious",
+    "text": "Seit 2014 bieten wir erstklassige Schönheitsbehandlungen mit höchster Professionalität und Sorgfalt. Unser erfahrenes Team sorgt für Ihr Wohlbefinden und Ihre Schönheit. Mit modernen Technologien und hochwertigen Produkten verwirklichen wir Ihre Beauty-Träume."
+  },
+  "services": {
+    "title": "Unsere Dienstleistungen",
+    "description": "Entdecken Sie unser umfassendes Angebot an professionellen Beauty-Behandlungen",
+    "manicure": {
+      "title": "Maniküre & Pediküre",
+      "description": "Professionelle Hand- und Fusspflege mit hochwertigen CND Shellac Produkten. Wir bieten klassische Maniküre, Gel-Nägel und japanische Nagelpflegetechniken für langanhaltende Ergebnisse.",
+      "treatments": [
+        "Klassische Maniküre",
+        "Gel-Nägel",
+        "Shellac",
+        "Japanische Maniküre",
+        "Spa-Pediküre"
+      ]
+    },
+    "waxing": {
+      "title": "Waxing",
+      "description": "Sanfte und effektive Haarentfernung mit Warmwachs. Unsere erfahrenen Kosmetikerinnen sorgen für eine schmerzarme Behandlung mit professionellen Produkten.",
+      "treatments": [
+        "Beine",
+        "Bikini-Zone",
+        "Achseln",
+        "Gesicht",
+        "Ganzkörper"
+      ]
+    },
+    "laser": {
+      "title": "Laser-Haarentfernung",
+      "description": "Dauerhafte Haarentfernung mit modernster SHR-Technologie. Unser 3-Wellenlängen-Gerät ist für alle Hauttypen geeignet und liefert sichere, langfristige Ergebnisse.",
+      "treatments": [
+        "Gesicht",
+        "Körper",
+        "Intimbereich",
+        "Beine",
+        "Achseln"
+      ]
+    },
+    "facials": {
+      "title": "Gesichtsbehandlungen",
+      "description": "Revitalisierende Gesichtsbehandlungen mit Dermalogica Profiprodukten. Von HydraFacial bis Anti-Aging – individuell auf Ihren Hauttyp abgestimmt.",
+      "treatments": [
+        "HydraFacial",
+        "Anti-Aging",
+        "Akne-Behandlung",
+        "Tiefenreinigung",
+        "Feuchtigkeitspflege"
+      ]
+    },
+    "lashes": {
+      "title": "Wimpern & Augenbrauen",
+      "description": "Perfekte Wimpern und Augenbrauen durch Verlängerungen, Lifting, Färben und Formen. Professionelle Anwendung für einen natürlichen, ausdrucksstarken Look.",
+      "treatments": [
+        "Wimpernverlängerung",
+        "Lash Lifting",
+        "Augenbrauen färben",
+        "Augenbrauen formen",
+        "Brow Lamination"
+      ]
+    }
+  },
+  "team": {
+    "title": "Unser Team",
+    "description": "Lernen Sie unsere erfahrenen Beauty-Spezialistinnen kennen",
+    "members": [
+      {
+        "name": "Sarah Müller",
+        "role": "Geschäftsführerin & Senior Stylistin"
+      },
+      {
+        "name": "Anna Schmidt",
+        "role": "Kosmetikerin & Waxing-Spezialistin"
+      },
+      {
+        "name": "Lisa Weber",
+        "role": "Laser-Technologin"
+      },
+      {
+        "name": "Maria Fischer",
+        "role": "Nagelpflege-Expertin"
+      },
+      {
+        "name": "Julia Meyer",
+        "role": "Wimpern- & Augenbrauen-Stylistin"
+      },
+      {
+        "name": "Laura Becker",
+        "role": "Gesichtsbehandlungs-Spezialistin"
+      },
+      {
+        "name": "Nina Wagner",
+        "role": "Beauty-Therapeutin"
+      },
+      {
+        "name": "Sophie Hofmann",
+        "role": "Kosmetikerin"
+      }
+    ]
+  },
+  "features": {
+    "title": "Warum uns wählen?",
+    "professionalism": {
+      "title": "Höchste Professionalität",
+      "description": "Zertifizierte Fachkräfte mit jahrelanger Erfahrung und kontinuierlicher Weiterbildung"
+    },
+    "products": {
+      "title": "Premium-Produkte",
+      "description": "Nur hochwertige Markenprodukte von Dermalogica, CND und anderen führenden Herstellern"
+    },
+    "location": {
+      "title": "Zentrale Lage",
+      "description": "Mitten in der Stadt, gut erreichbar mit öffentlichen Verkehrsmitteln"
+    }
+  },
+  "testimonials": {
+    "title": "Was unsere Kunden sagen",
+    "rating": "4.9/5.0",
+    "reviewCount": "500+ Bewertungen",
+    "reviews": [
+      {
+        "text": "Absolut professioneller Service! Ich komme seit Jahren hierher und bin immer begeistert.",
+        "author": "Maria K.",
+        "rating": 5
+      },
+      {
+        "text": "Die besten Gesichtsbehandlungen in Zürich. Meine Haut sieht fantastisch aus!",
+        "author": "Sophie L.",
+        "rating": 5
+      },
+      {
+        "text": "Sehr freundliches Team und hervorragende Ergebnisse bei der Laser-Haarentfernung.",
+        "author": "Anna M.",
+        "rating": 5
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontaktieren Sie uns",
+    "description": "Buchen Sie Ihren Termin oder kontaktieren Sie uns für weitere Informationen",
+    "form": {
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "message": "Nachricht",
+      "submit": "Nachricht senden",
+      "success": "Vielen Dank! Wir melden uns bald bei Ihnen.",
+      "error": "Fehler beim Senden. Bitte versuchen Sie es erneut.",
+      "firstNameRequired": "Vorname ist erforderlich",
+      "lastNameRequired": "Nachname ist erforderlich",
+      "emailRequired": "E-Mail ist erforderlich",
+      "emailInvalid": "Ungültige E-Mail-Adresse",
+      "messageRequired": "Nachricht ist erforderlich"
+    },
+    "info": {
+      "address": "Bahnhofstrasse 42, 8000 Zürich",
+      "phone": "+41 44 250 65 40",
+      "email": "info@ladylicious.ch",
+      "hours": {
+        "title": "Öffnungszeiten",
+        "weekdays": "Montag - Freitag: 09:00 - 19:00 Uhr",
+        "saturday": "Samstag: 09:00 - 17:00 Uhr",
+        "sunday": "Sonntag: Geschlossen"
+      }
+    }
+  },
+  "footer": {
+    "about": "Über uns",
+    "quickLinks": "Schnellzugriff",
+    "legal": "Rechtliches",
+    "impressum": "Impressum",
+    "dataProtection": "Datenschutz",
+    "copyright": "© 2024 Ladylicious. Alle Rechte vorbehalten.",
+    "description": "Ihr Premium Beauty Salon für professionelle Schönheitsbehandlungen im Herzen von Zürich."
+  },
+  "pages": {
+    "services": {
+      "title": "Unsere Dienstleistungen",
+      "subtitle": "Entdecken Sie unser komplettes Angebot",
+      "cta": "Termin vereinbaren"
+    },
+    "about": {
+      "title": "Über uns",
+      "subtitle": "Lernen Sie uns kennen",
+      "story": {
+        "heading": "Unsere Geschichte",
+        "text": "Seit 2014 sind wir Ihr zuverlässiger Partner für professionelle Schönheitsbehandlungen in Zürich. Mit Leidenschaft, Fachwissen und modernster Technologie sorgen wir täglich für strahlende Gesichter und zufriedene Kunden. Unser Team besteht aus zertifizierten Fachkräften, die sich kontinuierlich weiterbilden, um Ihnen die besten Behandlungen zu bieten. Wir legen Wert auf Qualität, Hygiene und persönliche Beratung – denn jede Kundin ist einzigartig und verdient individuelle Aufmerksamkeit."
+      }
+    },
+    "contact": {
+      "title": "Kontakt",
+      "subtitle": "Wir freuen uns auf Sie"
+    },
+    "impressum": {
+      "title": "Impressum",
+      "company": "Firmenname",
+      "companyPlaceholder": "Ladylicious AG",
+      "address": "Adresse",
+      "addressPlaceholder": "Bahnhofstrasse 42, 8000 Zürich, Schweiz",
+      "contact": "Kontakt",
+      "phone": "Telefon",
+      "email": "E-Mail",
+      "responsible": "Verantwortlich für den Inhalt",
+      "vat": "UID",
+      "register": "Handelsregister"
+    },
+    "dataProtection": {
+      "title": "Datenschutzerklärung",
+      "intro": "Diese Datenschutzerklärung klärt Sie über die Art, den Umfang und Zweck der Verarbeitung von personenbezogenen Daten innerhalb unseres Onlineangebotes auf.",
+      "collection": {
+        "title": "Datenerfassung",
+        "text": "Wir erheben und verwenden personenbezogene Daten nur, soweit dies zur Bereitstellung einer funktionsfähigen Website sowie unserer Inhalte und Leistungen erforderlich ist. Die Erhebung von Daten erfolgt stets auf freiwilliger Basis, soweit nicht anders gesetzlich vorgeschrieben."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "text": "Unsere Website verwendet Cookies. Das sind kleine Textdateien, die Ihr Webbrowser auf Ihrem Endgerät speichert. Cookies helfen uns dabei, unser Angebot nutzerfreundlicher zu gestalten. Sie können die Speicherung von Cookies in Ihren Browsereinstellungen deaktivieren."
+      },
+      "contact": {
+        "title": "Kontaktformular",
+        "text": "Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem Anfrageformular inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter."
+      },
+      "rights": {
+        "title": "Ihre Rechte",
+        "text": "Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer personenbezogenen Daten. Sie können jederzeit Ihre Einwilligung zur Verarbeitung Ihrer Daten widerrufen. Kontaktieren Sie uns hierfür jederzeit unter den Kontaktangaben in unserem Impressum."
+      }
+    }
+  }
+}

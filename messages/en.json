@@ -1,0 +1,243 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "title": "Premium Beauty Salon in Zurich",
+    "subtitle": "Professional Beauty Treatments since 2014",
+    "cta": "Book Appointment"
+  },
+  "intro": {
+    "heading": "Welcome to Ladylicious",
+    "text": "Since 2014, we have been offering first-class beauty treatments with the highest professionalism and care. Our experienced team ensures your well-being and beauty. With modern technologies and high-quality products, we make your beauty dreams come true."
+  },
+  "services": {
+    "title": "Our Services",
+    "description": "Discover our comprehensive range of professional beauty treatments",
+    "manicure": {
+      "title": "Manicure & Pedicure",
+      "description": "Professional hand and foot care with high-quality CND Shellac products. We offer classic manicure, gel nails, and Japanese nail care techniques for long-lasting results.",
+      "treatments": [
+        "Classic Manicure",
+        "Gel Nails",
+        "Shellac",
+        "Japanese Manicure",
+        "Spa Pedicure"
+      ]
+    },
+    "waxing": {
+      "title": "Waxing",
+      "description": "Gentle and effective hair removal with warm wax. Our experienced beauticians ensure a painless treatment with professional products.",
+      "treatments": [
+        "Legs",
+        "Bikini Area",
+        "Underarms",
+        "Face",
+        "Full Body"
+      ]
+    },
+    "laser": {
+      "title": "Laser Hair Removal",
+      "description": "Permanent hair removal with state-of-the-art SHR technology. Our 3-wavelength device is suitable for all skin types and delivers safe, long-term results.",
+      "treatments": [
+        "Face",
+        "Body",
+        "Intimate Area",
+        "Legs",
+        "Underarms"
+      ]
+    },
+    "facials": {
+      "title": "Facial Treatments",
+      "description": "Revitalizing facial treatments with Dermalogica professional products. From HydraFacial to anti-aging – individually tailored to your skin type.",
+      "treatments": [
+        "HydraFacial",
+        "Anti-Aging",
+        "Acne Treatment",
+        "Deep Cleansing",
+        "Moisturizing"
+      ]
+    },
+    "lashes": {
+      "title": "Lashes & Brows",
+      "description": "Perfect lashes and brows through extensions, lifting, tinting, and shaping. Professional application for a natural, expressive look.",
+      "treatments": [
+        "Lash Extensions",
+        "Lash Lifting",
+        "Brow Tinting",
+        "Brow Shaping",
+        "Brow Lamination"
+      ]
+    }
+  },
+  "team": {
+    "title": "Our Team",
+    "description": "Meet our experienced beauty specialists",
+    "members": [
+      {
+        "name": "Sarah Müller",
+        "role": "Owner & Senior Stylist"
+      },
+      {
+        "name": "Anna Schmidt",
+        "role": "Beautician & Waxing Specialist"
+      },
+      {
+        "name": "Lisa Weber",
+        "role": "Laser Technologist"
+      },
+      {
+        "name": "Maria Fischer",
+        "role": "Nail Care Expert"
+      },
+      {
+        "name": "Julia Meyer",
+        "role": "Lash & Brow Stylist"
+      },
+      {
+        "name": "Laura Becker",
+        "role": "Facial Treatment Specialist"
+      },
+      {
+        "name": "Nina Wagner",
+        "role": "Beauty Therapist"
+      },
+      {
+        "name": "Sophie Hofmann",
+        "role": "Beautician"
+      }
+    ]
+  },
+  "features": {
+    "title": "Why Choose Us?",
+    "professionalism": {
+      "title": "Highest Professionalism",
+      "description": "Certified professionals with years of experience and continuous training"
+    },
+    "products": {
+      "title": "Premium Products",
+      "description": "Only high-quality branded products from Dermalogica, CND and other leading manufacturers"
+    },
+    "location": {
+      "title": "Central Location",
+      "description": "Right in the city center, easily accessible by public transportation"
+    }
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+    "rating": "4.9/5.0",
+    "reviewCount": "500+ Reviews",
+    "reviews": [
+      {
+        "text": "Absolutely professional service! I've been coming here for years and am always thrilled.",
+        "author": "Maria K.",
+        "rating": 5
+      },
+      {
+        "text": "The best facial treatments in Zurich. My skin looks fantastic!",
+        "author": "Sophie L.",
+        "rating": 5
+      },
+      {
+        "text": "Very friendly team and excellent results with laser hair removal.",
+        "author": "Anna M.",
+        "rating": 5
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Book your appointment or contact us for more information",
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Thank you! We will get back to you soon.",
+      "error": "Error sending. Please try again.",
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email address",
+      "messageRequired": "Message is required"
+    },
+    "info": {
+      "address": "Bahnhofstrasse 42, 8000 Zurich",
+      "phone": "+41 44 250 65 40",
+      "email": "info@ladylicious.ch",
+      "hours": {
+        "title": "Opening Hours",
+        "weekdays": "Monday - Friday: 09:00 AM - 07:00 PM",
+        "saturday": "Saturday: 09:00 AM - 05:00 PM",
+        "sunday": "Sunday: Closed"
+      }
+    }
+  },
+  "footer": {
+    "about": "About",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "impressum": "Imprint",
+    "dataProtection": "Data Protection",
+    "copyright": "© 2024 Ladylicious. All rights reserved.",
+    "description": "Your premium beauty salon for professional beauty treatments in the heart of Zurich."
+  },
+  "pages": {
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Discover our complete offering",
+      "cta": "Book Appointment"
+    },
+    "about": {
+      "title": "About Us",
+      "subtitle": "Get to know us",
+      "story": {
+        "heading": "Our Story",
+        "text": "Since 2014, we have been your reliable partner for professional beauty treatments in Zurich. With passion, expertise, and state-of-the-art technology, we ensure radiant faces and satisfied customers every day. Our team consists of certified professionals who continuously train to offer you the best treatments. We value quality, hygiene, and personal consultation – because every customer is unique and deserves individual attention."
+      }
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "We look forward to hearing from you"
+    },
+    "impressum": {
+      "title": "Imprint",
+      "company": "Company Name",
+      "companyPlaceholder": "Ladylicious AG",
+      "address": "Address",
+      "addressPlaceholder": "Bahnhofstrasse 42, 8000 Zurich, Switzerland",
+      "contact": "Contact",
+      "phone": "Phone",
+      "email": "Email",
+      "responsible": "Responsible for Content",
+      "vat": "VAT ID",
+      "register": "Commercial Register"
+    },
+    "dataProtection": {
+      "title": "Privacy Policy",
+      "intro": "This privacy policy explains the nature, scope and purpose of the processing of personal data within our online offering.",
+      "collection": {
+        "title": "Data Collection",
+        "text": "We collect and use personal data only to the extent necessary to provide a functional website and our content and services. Data collection is always voluntary, unless otherwise required by law."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "text": "Our website uses cookies. These are small text files that your web browser stores on your device. Cookies help us make our offering more user-friendly. You can disable cookie storage in your browser settings."
+      },
+      "contact": {
+        "title": "Contact Form",
+        "text": "If you send us inquiries via contact form, your details from the inquiry form including the contact data you provided will be stored by us for the purpose of processing the inquiry and in case of follow-up questions. We do not share this data without your consent."
+      },
+      "rights": {
+        "title": "Your Rights",
+        "text": "You have the right to information, correction, deletion and restriction of the processing of your personal data. You can revoke your consent to the processing of your data at any time. Please contact us at any time using the contact details in our imprint."
+      }
+    }
+  }
+}

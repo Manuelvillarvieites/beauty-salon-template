@@ -1,0 +1,243 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "title": "Premier Beauty Salon in Zurich",
+    "subtitle": "Professional beauty treatments since 2014",
+    "cta": "Book Appointment"
+  },
+  "intro": {
+    "heading": "Welcome to [Salon Name]",
+    "text": "Since 2014, we have been providing premium beauty treatments with the highest level of professionalism and care. Our experienced team ensures your well-being and beauty."
+  },
+  "services": {
+    "title": "Our Services",
+    "description": "Discover our comprehensive range of professional beauty treatments",
+    "manicure": {
+      "title": "Manicure & Pedicure",
+      "description": "Professional hand and foot care with high-quality CND Shellac products. We offer classic manicures, gel nails, and Japanese nail care techniques for long-lasting results.",
+      "treatments": [
+        "Classic Manicure",
+        "Gel Nails",
+        "Shellac",
+        "Japanese Manicure",
+        "Spa Pedicure"
+      ]
+    },
+    "waxing": {
+      "title": "Waxing",
+      "description": "Gentle and effective hair removal with warm wax. Our experienced beauticians ensure a low-pain treatment with professional products.",
+      "treatments": [
+        "Legs",
+        "Bikini Area",
+        "Underarms",
+        "Face",
+        "Full Body"
+      ]
+    },
+    "laser": {
+      "title": "Laser Hair Removal",
+      "description": "Permanent hair removal with state-of-the-art SHR technology from Germany. Our 3-wavelength device is suitable for all skin types and delivers safe, long-term results.",
+      "treatments": [
+        "Face",
+        "Body",
+        "Intimate Area",
+        "Legs",
+        "Underarms"
+      ]
+    },
+    "facials": {
+      "title": "Facials",
+      "description": "Revitalizing facial treatments with Dermalogica professional products. From HydraFacial to anti-aging – individually tailored to your skin type.",
+      "treatments": [
+        "HydraFacial",
+        "Anti-Aging",
+        "Acne Treatment",
+        "Deep Cleansing",
+        "Hydration Treatment"
+      ]
+    },
+    "lashes": {
+      "title": "Lashes & Brows",
+      "description": "Perfect lashes and brows through extensions, lifting, tinting, and shaping. Professional application for a natural, expressive look.",
+      "treatments": [
+        "Lash Extensions",
+        "Lash Lifting",
+        "Brow Tinting",
+        "Brow Shaping",
+        "Brow Lamination"
+      ]
+    }
+  },
+  "team": {
+    "title": "Our Team",
+    "description": "Meet our experienced beauty specialists",
+    "members": [
+      {
+        "name": "Sarah Müller",
+        "role": "Owner & Senior Stylist"
+      },
+      {
+        "name": "Anna Schmidt",
+        "role": "Beautician & Waxing Specialist"
+      },
+      {
+        "name": "Lisa Weber",
+        "role": "Laser Technician"
+      },
+      {
+        "name": "Maria Fischer",
+        "role": "Nail Care Expert"
+      },
+      {
+        "name": "Julia Meyer",
+        "role": "Lash & Brow Stylist"
+      },
+      {
+        "name": "Laura Becker",
+        "role": "Facial Treatment Specialist"
+      },
+      {
+        "name": "Nina Wagner",
+        "role": "Beauty Therapist"
+      },
+      {
+        "name": "Sophie Hofmann",
+        "role": "Beautician"
+      }
+    ]
+  },
+  "features": {
+    "title": "Why Choose Us?",
+    "professionalism": {
+      "title": "Highest Professionalism",
+      "description": "Certified professionals with years of experience and continuous training"
+    },
+    "products": {
+      "title": "Premium Products",
+      "description": "Only high-quality brand products from Dermalogica, CND, and other leading manufacturers"
+    },
+    "location": {
+      "title": "Central Location",
+      "description": "Located in the city center, easily accessible by public transportation"
+    }
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "rating": "4.9/5.0",
+    "reviewCount": "500+ Reviews",
+    "reviews": [
+      {
+        "text": "Absolutely professional service! I've been coming here for years and am always thrilled.",
+        "author": "Maria K.",
+        "rating": 5
+      },
+      {
+        "text": "The best facials in Zurich. My skin looks fantastic!",
+        "author": "Sophie L.",
+        "rating": 5
+      },
+      {
+        "text": "Very friendly team and excellent results with laser hair removal.",
+        "author": "Anna M.",
+        "rating": 5
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Book your appointment or contact us for more information",
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Thank you! We'll get back to you soon.",
+      "error": "Error sending message. Please try again.",
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email address",
+      "messageRequired": "Message is required"
+    },
+    "info": {
+      "address": "Sample Street 123, 8000 Zurich",
+      "phone": "+41 44 123 45 67",
+      "email": "info@beautysalon.ch",
+      "hours": {
+        "title": "Opening Hours",
+        "weekdays": "Monday - Friday: 09:00 AM - 07:00 PM",
+        "saturday": "Saturday: 09:00 AM - 05:00 PM",
+        "sunday": "Sunday: Closed"
+      }
+    }
+  },
+  "footer": {
+    "about": "About Us",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "impressum": "Imprint",
+    "dataProtection": "Privacy Policy",
+    "copyright": "© 2024 Beauty Salon. All rights reserved.",
+    "description": "Your beauty salon for professional beauty treatments in the heart of Zurich."
+  },
+  "pages": {
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Discover our complete offering",
+      "cta": "Book Appointment"
+    },
+    "about": {
+      "title": "About Us",
+      "subtitle": "Get to know us",
+      "story": {
+        "heading": "Our Story",
+        "text": "Since 2014, we have been your reliable partner for professional beauty treatments. With passion, expertise, and state-of-the-art technology, we create radiant faces and satisfied clients every day. Our team consists of certified professionals who continuously train to provide you with the best treatments."
+      }
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "We look forward to hearing from you"
+    },
+    "impressum": {
+      "title": "Imprint",
+      "company": "Company Name",
+      "companyPlaceholder": "[Insert Company Name]",
+      "address": "Address",
+      "addressPlaceholder": "[Insert Address]",
+      "contact": "Contact",
+      "phone": "Phone",
+      "email": "Email",
+      "responsible": "Responsible for Content",
+      "vat": "VAT ID",
+      "register": "Commercial Register"
+    },
+    "dataProtection": {
+      "title": "Privacy Policy",
+      "intro": "This privacy policy explains the nature, scope, and purpose of processing personal data within our online services.",
+      "collection": {
+        "title": "Data Collection",
+        "text": "We collect and use personal data only to the extent necessary to provide a functional website and our content and services."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "text": "Our website uses cookies. These are small text files that your web browser stores on your device. Cookies help us make our offering more user-friendly."
+      },
+      "contact": {
+        "title": "Contact Form",
+        "text": "If you send us inquiries via the contact form, your details from the inquiry form, including the contact data you provided there, will be stored by us for the purpose of processing the inquiry and in case of follow-up questions."
+      },
+      "rights": {
+        "title": "Your Rights",
+        "text": "You have the right to information, correction, deletion, and restriction of the processing of your personal data."
+      }
+    }
+  }
+}
