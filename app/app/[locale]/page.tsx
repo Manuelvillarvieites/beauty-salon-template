@@ -100,23 +100,21 @@ export default async function HomePage() {
         {/* Hero Section */}
         <section className="relative h-[620px] overflow-hidden">
           <div
-            className="absolute inset-0 bg-cover bg-center"
-            style={{
-              backgroundImage: "linear-gradient(rgba(87, 83, 72, 0.6), rgba(87, 83, 72, 0.6)), url('/images/hero-bg.jpg')",
-            }}
+            className="absolute inset-0 bg-cover bg-center bg-[url('/images/hero-bg.jpg')]"
           >
-            <div className="container mx-auto flex h-full items-center justify-center px-4 sm:px-6 lg:px-8">
+            <div className="absolute inset-0 bg-primary/80"></div>
+            <div className="container mx-auto flex h-full items-center justify-center px-4 sm:px-6 lg:px-8 relative z-10">
               <div className="flex max-w-4xl flex-col gap-8 text-center">
-                <h1 className="text-5xl font-bold text-white md:text-6xl lg:text-7xl">
+                <h1 className="text-5xl font-bold text-primary-foreground md:text-6xl lg:text-7xl">
                   {t('hero.title')}
                 </h1>
-                <p className="text-xl text-white/90 md:text-2xl">
+                <p className="text-xl text-primary-foreground/90 md:text-2xl">
                   {t('hero.subtitle')}
                 </p>
                 <div className="flex flex-col justify-center gap-4 sm:flex-row">
                   <Button
                     size="lg"
-                    className="bg-[#7F715A] hover:bg-[#575348] text-white px-8 py-6 text-lg"
+                    className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg"
                   >
                     {t('hero.cta')}
                   </Button>
@@ -127,13 +125,13 @@ export default async function HomePage() {
         </section>
 
         {/* Introduction Section */}
-        <section className="bg-white py-16 md:py-24">
+        <section className="bg-background py-16 md:py-24">
           <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
-              <h2 className="mb-6 text-4xl font-bold text-[#575348] md:text-5xl">
+              <h2 className="mb-6 text-4xl font-bold text-foreground md:text-5xl">
                 {t('intro.heading')}
               </h2>
-              <p className="text-lg leading-relaxed text-gray-700 md:text-xl">
+              <p className="text-lg leading-relaxed text-muted-foreground md:text-xl">
                 {t('intro.text')}
               </p>
             </div>
@@ -141,17 +139,17 @@ export default async function HomePage() {
         </section>
 
         {/* Testimonials Section */}
-        <section className="bg-[#F9F9F9] py-16 md:py-24">
+        <section className="bg-muted py-16 md:py-24">
           <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-12 text-center">
-              <h2 className="mb-4 text-4xl font-bold text-[#575348] md:text-5xl">
+              <h2 className="mb-4 text-4xl font-bold text-foreground md:text-5xl">
                 {t('testimonials.title')}
               </h2>
               <div className="flex items-center justify-center gap-4">
-                <span className="text-2xl font-semibold text-[#7F715A]">
+                <span className="text-2xl font-semibold text-primary">
                   {t('testimonials.rating')}
                 </span>
-                <span className="text-gray-600">
+                <span className="text-muted-foreground">
                   {t('testimonials.reviewCount')}
                 </span>
               </div>
@@ -159,14 +157,14 @@ export default async function HomePage() {
 
             <div className="grid gap-8 md:grid-cols-3">
               {testimonials.map((testimonial, index) => (
-                <Card key={index} className="border-[#7F715A]/20 bg-white p-6">
+                <Card key={index} className="border-primary/20 bg-background p-6">
                   <div className="mb-4 flex gap-1">
                     {Array.from({ length: testimonial.rating }).map((_, i) => (
-                      <span key={i} className="text-[#7F715A]">★</span>
+                      <span key={i} className="text-primary">★</span>
                     ))}
                   </div>
-                  <p className="mb-4 text-gray-700">"{testimonial.text}"</p>
-                  <p className="font-semibold text-[#575348]">
+                  <p className="mb-4 text-muted-foreground">"{testimonial.text}"</p>
+                  <p className="font-semibold text-foreground">
                     — {testimonial.author}
                   </p>
                 </Card>
@@ -176,13 +174,13 @@ export default async function HomePage() {
         </section>
 
         {/* Services Section */}
-        <section className="bg-white py-16 md:py-24">
+        <section className="bg-background py-16 md:py-24">
           <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-12 text-center">
-              <h2 className="mb-4 text-4xl font-bold text-[#575348] md:text-5xl">
+              <h2 className="mb-4 text-4xl font-bold text-foreground md:text-5xl">
                 {t('services.title')}
               </h2>
-              <p className="text-lg text-gray-600 md:text-xl">
+              <p className="text-lg text-muted-foreground md:text-xl">
                 {t('services.description')}
               </p>
             </div>
@@ -193,27 +191,31 @@ export default async function HomePage() {
                 return (
                   <Card
                     key={service.key}
-                    className="overflow-hidden border-[#7F715A]/20 transition-all hover:shadow-lg"
+                    className="overflow-hidden border-primary/20 transition-all hover:shadow-lg p-0"
                   >
-                    <div className="relative h-48 bg-[#F9F9F9]">
-                      <div className="flex h-full items-center justify-center text-6xl">
-                        {service.icon}
-                      </div>
+                    <div className="relative h-64 w-full">
+                      <Image
+                        src={service.image}
+                        alt={serviceData.title}
+                        fill
+                        className="object-cover"
+                        priority={false}
+                      />
                     </div>
                     <div className="p-6">
-                      <h3 className="mb-3 text-2xl font-semibold text-[#575348]">
+                      <h3 className="mb-3 text-2xl font-semibold text-foreground">
                         {serviceData.title}
                       </h3>
-                      <p className="mb-4 text-gray-700">
+                      <p className="mb-4 text-muted-foreground">
                         {serviceData.description}
                       </p>
                       <div className="space-y-2">
-                        <p className="text-sm font-semibold text-[#7F715A]">
+                        <p className="text-sm font-semibold text-primary">
                           Treatments:
                         </p>
                         <ul className="space-y-1">
                           {serviceData.treatments.slice(0, 3).map((treatment, idx) => (
-                            <li key={idx} className="text-sm text-gray-600">
+                            <li key={idx} className="text-sm text-muted-foreground">
                               • {treatment}
                             </li>
                           ))}
@@ -228,13 +230,13 @@ export default async function HomePage() {
         </section>
 
         {/* Team Section */}
-        <section className="bg-[#F9F9F9] py-16 md:py-24">
+        <section className="bg-muted py-16 md:py-24">
           <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-12 text-center">
-              <h2 className="mb-4 text-4xl font-bold text-[#575348] md:text-5xl">
+              <h2 className="mb-4 text-4xl font-bold text-foreground md:text-5xl">
                 {t('team.title')}
               </h2>
-              <p className="text-lg text-gray-600 md:text-xl">
+              <p className="text-lg text-muted-foreground md:text-xl">
                 {t('team.description')}
               </p>
             </div>
@@ -243,22 +245,22 @@ export default async function HomePage() {
               {teamMembers.map((member, index) => (
                 <div
                   key={index}
-                  className="group rounded-lg border border-[#7F715A]/20 bg-white p-6 text-center transition-all hover:shadow-lg"
+                  className="group rounded-lg border border-primary/20 bg-background overflow-hidden text-center transition-all hover:shadow-lg"
                 >
-                  <div className="relative mb-4">
-                    <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br from-[#7F715A]/20 to-[#575348]/20">
-                      <span className="text-3xl font-bold text-[#575348]">
-                        {member.name
-                          .split(' ')
-                          .map((n) => n[0])
-                          .join('')}
-                      </span>
-                    </div>
+                  <div className="relative h-64 w-full">
+                    <Image
+                      src={`/images/team/member-${index + 1}.jpg`}
+                      alt={member.name}
+                      fill
+                      className="object-cover object-top"
+                    />
                   </div>
-                  <h3 className="mb-1 text-lg font-semibold text-[#575348]">
-                    {member.name}
-                  </h3>
-                  <p className="text-sm text-[#7F715A]">{member.role}</p>
+                  <div className="p-6">
+                    <h3 className="mb-1 text-lg font-semibold text-foreground">
+                      {member.name}
+                    </h3>
+                    <p className="text-sm text-primary">{member.role}</p>
+                  </div>
                 </div>
               ))}
             </div>
@@ -266,10 +268,10 @@ export default async function HomePage() {
         </section>
 
         {/* Features Section */}
-        <section className="bg-white py-16 md:py-24">
+        <section className="bg-background py-16 md:py-24">
           <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-12 text-center">
-              <h2 className="mb-4 text-4xl font-bold text-[#575348] md:text-5xl">
+              <h2 className="mb-4 text-4xl font-bold text-foreground md:text-5xl">
                 {t('features.title')}
               </h2>
             </div>
@@ -283,13 +285,13 @@ export default async function HomePage() {
                     key={feature.key}
                     className="flex flex-col items-center text-center"
                   >
-                    <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#7F715A]/10">
-                      <IconComponent className="h-8 w-8 text-[#7F715A]" />
+                    <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
+                      <IconComponent className="h-8 w-8 text-primary" />
                     </div>
-                    <h3 className="mb-3 text-xl font-semibold text-[#575348]">
+                    <h3 className="mb-3 text-xl font-semibold text-foreground">
                       {featureData.title}
                     </h3>
-                    <p className="text-gray-700">{featureData.description}</p>
+                    <p className="text-muted-foreground">{featureData.description}</p>
                   </div>
                 );
               })}
@@ -298,13 +300,13 @@ export default async function HomePage() {
         </section>
 
         {/* Contact Section */}
-        <section className="bg-[#F9F9F9] py-16 md:py-24">
+        <section className="bg-muted py-16 md:py-24">
           <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mb-12 text-center">
-              <h2 className="mb-4 text-4xl font-bold text-[#575348] md:text-5xl">
+              <h2 className="mb-4 text-4xl font-bold text-foreground md:text-5xl">
                 {t('contact.title')}
               </h2>
-              <p className="text-lg text-gray-600 md:text-xl">
+              <p className="text-lg text-muted-foreground md:text-xl">
                 {t('contact.description')}
               </p>
             </div>
@@ -313,38 +315,38 @@ export default async function HomePage() {
               {/* Contact Info */}
               <div className="space-y-6">
                 <div>
-                  <h3 className="mb-2 text-lg font-semibold text-[#575348]">
+                  <h3 className="mb-2 text-lg font-semibold text-foreground">
                     Address
                   </h3>
-                  <p className="text-gray-700">{t('contact.info.address')}</p>
+                  <p className="text-muted-foreground">{t('contact.info.address')}</p>
                 </div>
                 <div>
-                  <h3 className="mb-2 text-lg font-semibold text-[#575348]">
+                  <h3 className="mb-2 text-lg font-semibold text-foreground">
                     Phone
                   </h3>
                   <a
                     href={`tel:${t('contact.info.phone')}`}
-                    className="text-[#7F715A] hover:underline"
+                    className="text-primary hover:underline"
                   >
                     {t('contact.info.phone')}
                   </a>
                 </div>
                 <div>
-                  <h3 className="mb-2 text-lg font-semibold text-[#575348]">
+                  <h3 className="mb-2 text-lg font-semibold text-foreground">
                     Email
                   </h3>
                   <a
                     href={`mailto:${t('contact.info.email')}`}
-                    className="text-[#7F715A] hover:underline"
+                    className="text-primary hover:underline"
                   >
                     {t('contact.info.email')}
                   </a>
                 </div>
                 <div>
-                  <h3 className="mb-2 text-lg font-semibold text-[#575348]">
+                  <h3 className="mb-2 text-lg font-semibold text-foreground">
                     {t('contact.info.hours.title')}
                   </h3>
-                  <div className="space-y-1 text-gray-700">
+                  <div className="space-y-1 text-muted-foreground">
                     <p>{t('contact.info.hours.weekdays')}</p>
                     <p>{t('contact.info.hours.saturday')}</p>
                     <p>{t('contact.info.hours.sunday')}</p>
@@ -359,7 +361,7 @@ export default async function HomePage() {
                     <input
                       type="text"
                       placeholder={t('contact.form.firstName')}
-                      className="w-full rounded-lg border border-[#7F715A]/20 px-4 py-3 focus:border-[#7F715A] focus:outline-none"
+                      className="w-full rounded-lg border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none"
                       required
                     />
                   </div>
@@ -367,7 +369,7 @@ export default async function HomePage() {
                     <input
                       type="text"
                       placeholder={t('contact.form.lastName')}
-                      className="w-full rounded-lg border border-[#7F715A]/20 px-4 py-3 focus:border-[#7F715A] focus:outline-none"
+                      className="w-full rounded-lg border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none"
                       required
                     />
                   </div>
@@ -376,7 +378,7 @@ export default async function HomePage() {
                   <input
                     type="email"
                     placeholder={t('contact.form.email')}
-                    className="w-full rounded-lg border border-[#7F715A]/20 px-4 py-3 focus:border-[#7F715A] focus:outline-none"
+                    className="w-full rounded-lg border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none"
                     required
                   />
                 </div>
@@ -384,21 +386,21 @@ export default async function HomePage() {
                   <input
                     type="tel"
                     placeholder={t('contact.form.phone')}
-                    className="w-full rounded-lg border border-[#7F715A]/20 px-4 py-3 focus:border-[#7F715A] focus:outline-none"
+                    className="w-full rounded-lg border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none"
                   />
                 </div>
                 <div>
                   <textarea
                     placeholder={t('contact.form.message')}
                     rows={5}
-                    className="w-full rounded-lg border border-[#7F715A]/20 px-4 py-3 focus:border-[#7F715A] focus:outline-none"
+                    className="w-full rounded-lg border border-border bg-background px-4 py-3 text-foreground focus:border-primary focus:outline-none"
                     required
                   />
                 </div>
                 <Button
                   type="submit"
                   size="lg"
-                  className="w-full bg-[#7F715A] hover:bg-[#575348] text-white"
+                  className="w-full bg-primary hover:bg-primary/90 text-primary-foreground"
                 >
                   {t('contact.form.submit')}
                 </Button>

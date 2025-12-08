@@ -280,10 +280,10 @@ export default function ContactPage() {
       </section>
 
       {/* Map Placeholder */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="h-96 bg-gray-200 rounded-lg flex items-center justify-center">
-            <p className="text-gray-500">Google Maps integration placeholder</p>
+          <div className="h-96 bg-muted border border-border rounded-lg flex items-center justify-center">
+            <p className="text-muted-foreground">Google Maps integration placeholder</p>
           </div>
         </div>
       </section>

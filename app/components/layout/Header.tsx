@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link, usePathname, useRouter } from '@/i18n/navigation';
 import { Menu, X, Globe } from 'lucide-react';
+import { ThemeToggle } from '@/components/ui/ThemeToggle';
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -25,14 +26,14 @@ export default function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white border-b border-gray-200">
+    <header className="sticky top-0 z-50 w-full bg-background border-b border-border">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <div className="flex-shrink-0">
             <Link
               href="/"
-              className="text-xl md:text-2xl font-semibold text-[#575348] hover:text-[#7F715A] transition-colors"
+              className="text-xl md:text-2xl font-semibold text-foreground hover:text-primary transition-colors"
             >
               Beauty Salon
             </Link>
@@ -44,10 +45,10 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-sm font-medium transition-colors hover:text-[#575348] ${
+                className={`text-sm font-medium transition-colors hover:text-foreground ${
                   pathname === link.href
-                    ? 'text-[#575348] border-b-2 border-[#575348]'
-                    : 'text-gray-600'
+                    ? 'text-foreground border-b-2 border-primary'
+                    : 'text-muted-foreground'
                 }`}
               >
                 {link.label}
@@ -57,14 +58,17 @@ export default function Header() {
 
           {/* Desktop Actions */}
           <div className="hidden md:flex items-center space-x-4">
+            {/* Theme Toggle */}
+            <ThemeToggle />
+
             {/* Language Switcher */}
-            <div className="flex items-center space-x-2 border border-gray-300 rounded-md p-1">
+            <div className="flex items-center space-x-2 border border-border rounded-md p-1">
               <button
                 onClick={() => switchLocale('de')}
                 className={`px-3 py-1 text-sm font-medium rounded transition-colors ${
                   locale === 'de'
-                    ? 'bg-[#575348] text-white'
-                    : 'text-gray-600 hover:bg-gray-100'
+                    ? 'bg-primary text-primary-foreground'
+                    : 'text-muted-foreground hover:bg-muted'
                 }`}
               >
                 DE
@@ -73,8 +77,8 @@ export default function Header() {
                 onClick={() => switchLocale('en')}
                 className={`px-3 py-1 text-sm font-medium rounded transition-colors ${
                   locale === 'en'
-                    ? 'bg-[#575348] text-white'
-                    : 'text-gray-600 hover:bg-gray-100'
+                    ? 'bg-primary text-primary-foreground'
+                    : 'text-muted-foreground hover:bg-muted'
                 }`}
               >
                 EN
@@ -84,7 +88,7 @@ export default function Header() {
             {/* CTA Button */}
             <Link
               href="/contact"
-              className="bg-[#575348] text-white px-6 py-2 rounded-md text-sm font-medium hover:bg-[#7F715A] transition-colors"
+              className="bg-primary text-primary-foreground px-6 py-2 rounded-md text-sm font-medium hover:bg-primary/90 transition-colors"
             >
               {t('bookNow')}
             </Link>
@@ -93,7 +97,7 @@ export default function Header() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 rounded-md text-gray-600 hover:bg-gray-100 transition-colors"
+            className="md:hidden p-2 rounded-md text-muted-foreground hover:bg-muted transition-colors"
             aria-label="Toggle menu"
           >
             {mobileMenuOpen ? (
@@ -106,17 +110,17 @@ export default function Header() {
 
         {/* Mobile Menu */}
         {mobileMenuOpen && (
-          <div className="md:hidden py-4 border-t border-gray-200">
+          <div className="md:hidden py-4 border-t border-border">
             <nav className="flex flex-col space-y-4">
               {navigationLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`text-base font-medium transition-colors hover:text-[#575348] ${
+                  className={`text-base font-medium transition-colors hover:text-foreground ${
                     pathname === link.href
-                      ? 'text-[#575348]'
-                      : 'text-gray-600'
+                      ? 'text-foreground'
+                      : 'text-muted-foreground'
                   }`}
                 >
                   {link.label}
@@ -124,18 +128,18 @@ export default function Header() {
               ))}
 
               {/* Mobile Language Switcher */}
-              <div className="pt-4 border-t border-gray-200">
+              <div className="pt-4 border-t border-border">
                 <div className="flex items-center space-x-2 mb-4">
-                  <Globe className="h-5 w-5 text-gray-600" />
-                  <span className="text-sm font-medium text-gray-600">Language</span>
+                  <Globe className="h-5 w-5 text-muted-foreground" />
+                  <span className="text-sm font-medium text-muted-foreground">Language</span>
                 </div>
                 <div className="flex space-x-2">
                   <button
                     onClick={() => switchLocale('de')}
                     className={`flex-1 px-4 py-2 text-sm font-medium rounded transition-colors ${
                       locale === 'de'
-                        ? 'bg-[#575348] text-white'
-                        : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
+                        ? 'bg-primary text-primary-foreground'
+                        : 'bg-muted text-muted-foreground hover:bg-muted/80'
                     }`}
                   >
                     Deutsch
@@ -144,8 +148,8 @@ export default function Header() {
                     onClick={() => switchLocale('en')}
                     className={`flex-1 px-4 py-2 text-sm font-medium rounded transition-colors ${
                       locale === 'en'
-                        ? 'bg-[#575348] text-white'
-                        : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
+                        ? 'bg-primary text-primary-foreground'
+                        : 'bg-muted text-muted-foreground hover:bg-muted/80'
                     }`}
                   >
                     English
@@ -157,7 +161,7 @@ export default function Header() {
               <Link
                 href="/contact"
                 onClick={() => setMobileMenuOpen(false)}
-                className="bg-[#575348] text-white px-6 py-3 rounded-md text-center text-base font-medium hover:bg-[#7F715A] transition-colors"
+                className="bg-primary text-primary-foreground px-6 py-3 rounded-md text-center text-base font-medium hover:bg-primary/90 transition-colors"
               >
                 {t('bookNow')}
               </Link>
